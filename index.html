@@ -524,6 +524,16 @@
 
   <!-- SCRIPT PARA DOSSIER, CINTA DEL NOMBRE Y VISOR GRANDE DE IMAGEN -->
   <script>
+    if ("scrollRestoration" in history) {
+      history.scrollRestoration = "manual";
+    }
+
+    window.addEventListener("pageshow", () => {
+      window.scrollTo(0, 0);
+    });
+
+    window.scrollTo(0, 0);
+
     const sharedFocus = {
       intro: "Investigo el trasfondo cultural, conceptual y de audiencia para traducir ideas y datos en piezas visuales auténticas, claras y con criterio humano, cuidando la jerarquía tipográfica y la composición.",
       points: [

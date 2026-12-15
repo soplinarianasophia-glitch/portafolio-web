@@ -26,7 +26,7 @@
 }
 
 html {
-  scroll-behavior: smooth;
+  scroll-behavior: auto;
 }
 
 body {
@@ -376,12 +376,12 @@ body {
   outline: 2px dashed var(--rosa-principal);
   outline-offset: -7px;
   box-shadow: 7px 7px 0px var(--rosa-claro);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  transition: box-shadow 0.25s ease;
 }
 
 .lala-card:hover {
-  transform: translateY(-6px);
-  box-shadow: 10px 10px 0px var(--rosa-principal);
+  transform: none;
+  box-shadow: 9px 9px 0px var(--rosa-principal);
 }
 
 /* Cintas adhesivas / listones decorativos */
@@ -450,11 +450,12 @@ body {
   height: 100%;
   object-fit: cover;
   display: block;
-  transition: transform 0.4s ease;
+  transform: none;
+  transition: none;
 }
 
 .lala-card:hover .card-img img {
-  transform: scale(1.04);
+  transform: none;
 }
 
 .card-info {
